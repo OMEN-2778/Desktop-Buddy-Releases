@@ -1,6 +1,6 @@
 # Desktop Buddy · PC 单机测试版
 
-[下载 Windows x64 单机包（74.7 MiB）](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-cedar/Desktop-Buddy-PC-Test-Win64.zip) · [文件校验值](SHA256SUMS.txt)
+[下载 Windows x64 单机包（78.7 MiB）](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-cedar/Desktop-Buddy-PC-Test-Win64.zip) · [文件校验值](SHA256SUMS.txt)
 
 适用 Windows 10 / 11 x64，需要 Microsoft Edge WebView2 运行时。**完整解压后**运行 Desktop Buddy PC Test.exe，请保留同目录的 DLL。测试版未经代码签名，无需登录，游戏素材和全部音乐音效已内置。
 
@@ -11,7 +11,16 @@
 - 乘火箭前选择涂装与速度，飞行时暂停主世界时间和需求。点击火箭互动或返航。
 - 还可以测试人物与亲友自定义、商场购物、节日摊、平板仓库、送礼与房屋装修。
 
-## 本次更新
+## 航天中心新配色与两首原创配乐
+
+打开日记旁的设置，调高「背景音乐」即可试听。两首歌均已内置，飞行与返航时自动切换。
+
+- [《发射场的海风》 · 地面 · 96 秒](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-cedar/launch-bay.mp3)
+- [《没有回音的频率》 · 太空 · 128 秒](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-cedar/deep-orbit.mp3)
+
+![航天中心昼夜实机画面](Orbit-Center.png)
+
+## 飞行与操作
 
 - 普通喷射延长到 2.2 秒，新增超级喷射、超级倒车和鼠标追踪。悬停不会让小人停住。点火箭选择「鼠标追踪」，点「取消追踪」或「归位」退出。
 - 飞行中新增像素烟雾和星点，聊天换成游戏里的小胶囊。系统开启减少动态效果时会隐藏拖尾。
