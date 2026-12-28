@@ -1,10 +1,29 @@
 # Desktop Buddy · PC 单机测试版
 
-[下载 Windows x64 单机包（78.7 MiB）](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-cedar/Desktop-Buddy-PC-Test-Win64.zip) · [文件校验值](SHA256SUMS.txt)
+[下载 Windows x64 单机包（76.4 MiB）](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-cedar/Desktop-Buddy-PC-Test-Win64.zip) · [文件校验值](SHA256SUMS.txt)
 
 适用 Windows 10 / 11 x64，需要 Microsoft Edge WebView2 运行时。**完整解压后**运行 Desktop Buddy PC Test.exe，请保留同目录的 DLL。测试版未经代码签名，无需登录，游戏素材和全部音乐音效已内置。
 
 默认进度在 `%APPDATA%\com.desktopbuddy.pctest`，与正式版和之前的航天中心测试版分开。上个 PC 单机综合测试版可沿用原测试存档。其他版本想延续进度，可先在旧版导出存档，再将副本导入。不要将两个版本指向同一个存档目录。此包不自动更新。
+
+## 听歌与专注
+把鼠标移到心情图标上，点音符打开播放器。按住封面或空白处拖动。点封面打开歌单，右上角的扬声器可直接调音量。
+
+![播放器](Player.png)
+
+点右下角的三个圆点展开工具。细雨、壁炉、海浪、键盘可以单独调节。音乐调到零也能只听环境音。
+
+![环境音](Mixer.png)
+
+番茄钟有 15、25、45 和 60 分钟四档。播放器暂停游戏，专注时间照常走。退出播放器停止声音，计时继续。
+
+![番茄钟](Focus.png)
+
+38 首常规曲目都可以直接听。完成一次专注或前往 11 个地点，收集 12 张特别版封面。收藏和播放设置保存在本机。
+
+[深色唱片页](Records.png) · [特别版封面](Special.png) · [查看全部封面，含收藏剧透](Sleeves.png)
+
+## 其他测试内容
 
 - 从家门去机场。左侧航站牌可去雪松镇，火箭航站牌可前往航天中心。
 - 体验雪松镇四季音乐、山林视差、滑雪、滑冰、节日与圣诞家饰。音乐默认静音，点日记旁的设置调整音量。
