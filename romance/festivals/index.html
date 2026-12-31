@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>桌面小屋　春秋节日实景</title>
+<style>
+*{box-sizing:border-box}body{--ink:#35344a;--muted:#726c72;--cream:#fffaf0;--line:#e2d9cb;--accent:#306957;--fill:#e1f0d9;--bg:#fbf7ec;background:var(--bg);margin:0;color:var(--ink);font:16px/1.5 system-ui,"PingFang SC","Noto Sans CJK SC",sans-serif}body.fall{--accent:#954922;--fill:#ffe2b1;--bg:#fff6e9}
+main{max-width:1160px;margin:auto;padding:26px 34px 42px}h1,h2,p,figure{margin:0}h1{font-size:clamp(24px,3vw,34px);letter-spacing:.03em}h2{font-size:22px}p{color:var(--muted);font-size:15px;margin:6px 0 15px;line-height:1.75}header,.row,.info,.controls,.pick{display:flex;align-items:center;flex-wrap:wrap;gap:9px}header,.info{justify-content:space-between}header{margin-bottom:20px}.info{padding:10px 1px 5px}.kicker{color:var(--accent);font-size:14px;letter-spacing:.13em;font-weight:800;margin-bottom:3px}
+button{appearance:none;cursor:pointer;color:inherit;font:inherit;background:transparent;border:0;padding:0;text-align:inherit;touch-action:manipulation;transition:color .13s,background-color .13s,transform .13s}button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid #5285ac;outline-offset:2px}nav button,.chip{padding:8px 15px;font-weight:650;border-radius:13px;border:1px solid var(--line);background:var(--cream);box-shadow:0 2px 0 var(--line)}nav{display:flex;gap:10px}
+nav [aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 2px 0 #363341}.chip[aria-pressed=true]{background:var(--fill);color:var(--accent);border-color:var(--accent);box-shadow:0 2px 0 var(--accent)}
+#stage{border:1px solid var(--line);border-radius:21px;background:#fffdfa;box-shadow:0 4px 0 var(--line);padding:17px}img{display:block;width:100%;height:auto}.picture{display:block;border-radius:12px;overflow:hidden;width:100%;cursor:zoom-in;box-shadow:0 0 0 1px #644b4d24}.picture img{image-rendering:pixelated}
+.controls{padding:0 0 17px}.pick{margin-top:12px;gap:8px}.pick .chip{font-size:15px;padding:6px 13px}small{font-size:14px;color:var(--muted)}
+section{margin-top:38px}.sheet{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:17px}figcaption{font-weight:650;font-size:15px;margin:8px 0 5px}.city{display:grid;grid-template-columns:minmax(0,1fr) 222px;align-items:start;gap:20px}.chart{width:100%;aspect-ratio:994/2176;position:relative;overflow:hidden;border-radius:12px}.chart img{position:absolute;left:50%;top:0;width:auto;height:100%;transform:translateX(-50%);pointer-events:none}
+.pin{position:absolute;translate:-50% -50%;width:13px;height:13px;box-shadow:0 0 0 2px white,0 1px 5px 2px #35344a82;border-radius:50%}.pin:hover,.pin:focus-visible{z-index:3;scale:1.25}.pin[aria-pressed=true]{outline:3px solid #332d39;outline-offset:2px;z-index:2}.shop{background:#ca563c}.gate{background:#8d58b5}.play{background:#217877}.stamp{background:#ffe69a;color:#3e2c1e;border:1px solid #5b3429;font-weight:800;font-size:13px;line-height:16px;width:19px;height:19px;text-align:center}.legend{font-size:13px;display:flex;gap:11px;flex-wrap:wrap;justify-content:center;margin-top:10px}.legend b{display:inline-block;border-radius:50%;width:10px;height:10px;margin-right:4px}footer{margin-top:32px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:14px;line-height:1.8}
+dialog{padding:0;border:none;background:transparent;color:white;max-width:96vw;max-height:98dvh;overflow:visible;text-align:center}dialog::backdrop{background:#1b1823e8}dialog img{display:block;width:auto;max-width:96vw;max-height:80dvh;max-height:min(80dvh,1200px);object-fit:contain;margin:auto;image-rendering:pixelated;border-radius:8px}dialog div{padding:12px 0}dialog button{padding:7px 18px;color:var(--ink);border-radius:12px;background:#fffaf0;font-weight:700}
+@media(max-width:850px){main{padding:20px}.city{grid-template-columns:1fr}.mapPane{width:min(84%,335px);margin:0 auto}.sheet{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.sheet.pair{grid-template-columns:1fr}header{gap:17px}.chip{font-size:15px}.pin{width:17px;height:17px}.pin.stamp{width:22px;height:22px}.mapPane .legend{font-size:15px}}
+@media(max-width:550px){main{padding:16px 12px 28px}nav{width:100%}nav button{flex:1;text-align:center;padding:9px 3px;font-size:15px}.chip,.pick .chip{font-size:14px;padding:7px 10px}#stage{padding:10px;border-radius:16px}.controls{padding-bottom:12px}.info{gap:5px}.info strong{font-size:15px}.info small{font-size:12px}figcaption{font-size:14px}h2{font-size:20px}.sheet.scene{grid-template-columns:1fr}section{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+
+a{color:var(--accent);text-underline-offset:4px}
+a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #5285ac;outline-offset:3px}
+header{margin-bottom:13px}
+.links{display:flex;align-items:center;justify-content:flex-start;gap:10px 25px;flex-wrap:wrap;margin-bottom:15px}
+.links a{display:flex;align-items:center;min-height:38px;font-weight:650;font-size:15px}
+.picture{background:#f3eee5;text-decoration:none}
+.picture img,#light img{-webkit-touch-callout:default;touch-action:pinch-zoom pan-x pan-y}
+#light{width:fit-content;max-width:98vw;max-height:98vh;max-height:98dvh;overflow:auto}
+#light::backdrop{background:#1c1926f5}
+#light img{max-height:calc(96vh - 102px);max-height:calc(96dvh - 102px)}
+#light #caption{padding:9px 0;line-height:1.3;font-weight:650}
+#light .view-actions{display:flex;justify-content:center;gap:12px;padding:4px}
+#light button,#light .original{border-radius:12px;min-width:108px;line-height:28px;text-align:center;padding:8px 12px;font-size:16px;font-weight:650}
+#light .original{background:#454050;color:#fff;text-decoration:none}
+body:has(dialog[open]){overflow:hidden}
+.select-site{display:flex;align-items:center;margin-top:17px;gap:10px}
+.select-site select{flex:1;min-width:0;background:#fffaf1;color:var(--accent);border:1px solid var(--line);font:inherit;font-size:16px;border-radius:12px;min-height:44px;padding:6px 8px}
+.select-site label,summary{font-weight:650}
+summary{padding:8px 3px;cursor:pointer;min-height:40px}
+details[open] summary{margin-bottom:4px}
+.mapPane{min-width:0}
+.chart{background:#d9e1e2}
+.pin{translate:none;transform:translate(-50%,-50%)}
+#stage{scroll-margin-top:8px}
+@media(max-width:850px){
+  .links{justify-content:space-around;gap:3px 8px}
+  .links a{font-size:14px;min-height:39px}
+  .mapPane{width:min(100%,355px)}
+  .city{gap:8px}
+  .sheet[style="--n:1"]{grid-template-columns:1fr}
+  .chip,.pick .chip{min-height:40px}
+  nav button{min-height:44px}
+  .pin{width:18px;height:18px}
+}
+@media(max-width:364px){.links{display:grid;grid-template-columns:repeat(2,1fr)}.links a{justify-content:center}}
+</style></head>
+<body><main><header><div><div class="kicker">桌面小屋</div><h1>春秋节日实景</h1></div><nav aria-label="地图"><button onclick="choose(0)">春季　茵菲谷</button><button onclick="choose(1)">秋季　栗尾市</button></nav></header>
+<div class="links" aria-label="直接查看">
+<a href="spring-overview.png">春季全览</a>
+<a href="autumn-overview.png">秋季全览</a>
+<a href="autumn.mp4">五站短片</a>
+<a href="fair-tour.pdf">图册 PDF</a>
+</div>
+<noscript><p>点上面的链接就能查看图片、短片和图册</p></noscript>
+<div id="stage"></div><div id="rest"></div>
+<footer>画面来自本地游戏测试存档，按节日切换日期并调整了栗尾市的修复进度。场景图取自电脑版，竖屏图为 390 × 722 的手机版网页预览。地图上的彩色定位点仅供这份图册导航使用</footer></main>
+<dialog id="light" aria-labelledby="caption"><img alt=""><div id="caption"></div><div class="view-actions"><a class="original">查看原图</a><button onclick="light.close()">关闭</button></div></dialog>
+<script>
+const sites=[["wind",271,241,302,254],["shop",576,249,546,270],["gate",342,228,342,262],["play",241,375,241,394],["shop",314,375,314,394],["flight",347,775,346,786],["gate",560,763,558,778],["shop",217,806,218,834],["play",660,806,658,834],["play",376,1134,378,1154],["gate",242,1143,242,1158],["shadow",471,1253,475,1294],["shop",561,1344,558,1294],["play",500,1343,502,1294],["shop",438,1601,386,1598],["play",550,1601,622,1598],["nuts",424,1691,390,1686],["shop",475,1691,390,1690],["shop",66,1803,74,1826],["play",399,1803,398,1826],["gate",730,1805,726,1822],["shop",162,1952,162,1978],["gate",344,1960,346,1978],["play",482,1955,482,1978],["boat",562,1956,562,1978]],img={"map":"map.png","before":"before.png","after":"after.png","spring-ui":"spring-ui.png","autumn-ui":"autumn-ui.png","v-end":"v-end.png","v-fruit":"v-fruit.png","v-play":"v-play.png","v-shop":"v-shop.png","c-boat":"c-boat.png","c-flight":"c-flight.png","c-gate":"c-gate.png","c-nuts":"c-nuts.png","c-shadow":"c-shadow.png","c-wind":"c-wind.png","s0-0":"s0-0.png","s0-1":"s0-1.png","s0-2":"s0-2.png","s0-3":"s0-3.png","s0-4":"s0-4.png","s0-5":"s0-5.png","s0-6":"s0-6.png","s0-7":"s0-7.png","s1-0":"s1-0.png","s1-1":"s1-1.png","s1-2":"s1-2.png","s1-3":"s1-3.png","s1-4":"s1-4.png","s1-5":"s1-5.png","s1-6":"s1-6.png","s1-7":"s1-7.png","s2-0":"s2-0.png","s2-1":"s2-1.png","s2-2":"s2-2.png","s2-3":"s2-3.png","s2-4":"s2-4.png","s2-5":"s2-5.png","s2-6":"s2-6.png","s2-7":"s2-7.png","s3-0":"s3-0.png","s3-1":"s3-1.png","s3-2":"s3-2.png","s3-3":"s3-3.png","s3-4":"s3-4.png","s3-5":"s3-5.png","s3-6":"s3-6.png","s3-7":"s3-7.png","s4-0":"s4-0.png","s4-1":"s4-1.png","s4-2":"s4-2.png","s4-3":"s4-3.png","s4-4":"s4-4.png","s4-5":"s4-5.png","s4-6":"s4-6.png","s4-7":"s4-7.png","a0-0":"a0-0.png","a0-1":"a0-1.png","a0-2":"a0-2.png","a0-3":"a0-3.png","a0-4":"a0-4.png","a0-5":"a0-5.png","a0-6":"a0-6.png","a0-7":"a0-7.png","a0-8":"a0-8.png","a0-9":"a0-9.png","a0-10":"a0-10.png","a0-11":"a0-11.png","a0-12":"a0-12.png","a0-13":"a0-13.png","a0-14":"a0-14.png","a0-15":"a0-15.png","a0-16":"a0-16.png","a0-17":"a0-17.png","a1-0":"a1-0.png","a1-1":"a1-1.png","a1-2":"a1-2.png","a1-3":"a1-3.png","a1-4":"a1-4.png","a1-5":"a1-5.png","a1-6":"a1-6.png","a1-7":"a1-7.png","a1-8":"a1-8.png","a1-9":"a1-9.png","a1-10":"a1-10.png","a1-11":"a1-11.png","a1-12":"a1-12.png","a1-13":"a1-13.png","a1-14":"a1-14.png","a1-15":"a1-15.png","a1-16":"a1-16.png","a1-17":"a1-17.png","a2-0":"a2-0.png","a2-1":"a2-1.png","a2-2":"a2-2.png","a2-3":"a2-3.png","a2-4":"a2-4.png","a2-5":"a2-5.png","a2-6":"a2-6.png","a2-7":"a2-7.png","a2-8":"a2-8.png","a2-9":"a2-9.png","a2-10":"a2-10.png","a2-11":"a2-11.png","a2-12":"a2-12.png","a2-13":"a2-13.png","a2-14":"a2-14.png","a2-15":"a2-15.png","a2-16":"a2-16.png","a2-17":"a2-17.png","eve-0":"eve-0.png","eve-1":"eve-1.png","eve-2":"eve-2.png","night-0":"night-0.png","night-1":"night-1.png","night-2":"night-2.png","night-3":"night-3.png","night-4":"night-4.png","night-5":"night-5.png","v0":"v0.png","v1":"v1.png","v2":"v2.png","v3":"v3.png","v4":"v4.png","event0":"event0.gif","event1":"event1.gif","event2":"event2.gif","event3":"event3.gif","event4":"event4.gif","play-book":"play-book.png","play-moon":"play-moon.png","play-ghost":"play-ghost.png","shop-book":"shop-book.png","shop-moon":"shop-moon.png","shop-ghost":"shop-ghost.png"},sizes={"map.png":[2736,1888],"before.png":[1368,944],"after.png":[1368,944],"spring-ui.png":[390,722],"autumn-ui.png":[390,722],"v-end.png":[390,722],"v-fruit.png":[390,722],"v-play.png":[390,722],"v-shop.png":[390,722],"c-boat.png":[390,722],"c-flight.png":[390,722],"c-gate.png":[390,722],"c-nuts.png":[390,722],"c-shadow.png":[390,722],"c-wind.png":[390,722],"s0-0.png":[1368,480],"s0-1.png":[1368,480],"s0-2.png":[1368,480],"s0-3.png":[1368,480],"s0-4.png":[1368,480],"s0-5.png":[1368,480],"s0-6.png":[1368,480],"s0-7.png":[1368,480],"s1-0.png":[1368,480],"s1-1.png":[1368,480],"s1-2.png":[1368,480],"s1-3.png":[1368,480],"s1-4.png":[1368,480],"s1-5.png":[1368,480],"s1-6.png":[1368,480],"s1-7.png":[1368,480],"s2-0.png":[1368,480],"s2-1.png":[1368,480],"s2-2.png":[1368,480],"s2-3.png":[1368,480],"s2-4.png":[1368,480],"s2-5.png":[1368,480],"s2-6.png":[1368,480],"s2-7.png":[1368,480],"s3-0.png":[1368,480],"s3-1.png":[1368,480],"s3-2.png":[1368,480],"s3-3.png":[1368,480],"s3-4.png":[1368,480],"s3-5.png":[1368,480],"s3-6.png":[1368,480],"s3-7.png":[1368,480],"s4-0.png":[1368,480],"s4-1.png":[1368,480],"s4-2.png":[1368,480],"s4-3.png":[1368,480],"s4-4.png":[1368,480],"s4-5.png":[1368,480],"s4-6.png":[1368,480],"s4-7.png":[1368,480],"a0-0.png":[1368,944],"a0-1.png":[1368,944],"a0-2.png":[1368,944],"a0-3.png":[1368,944],"a0-4.png":[1368,944],"a0-5.png":[1368,944],"a0-6.png":[1368,944],"a0-7.png":[1368,944],"a0-8.png":[1368,944],"a0-9.png":[1368,944],"a0-10.png":[1368,944],"a0-11.png":[1368,944],"a0-12.png":[1368,944],"a0-13.png":[1368,944],"a0-14.png":[1368,944],"a0-15.png":[1368,944],"a0-16.png":[1368,944],"a0-17.png":[1368,944],"a1-0.png":[1368,944],"a1-1.png":[1368,944],"a1-2.png":[1368,944],"a1-3.png":[1368,944],"a1-4.png":[1368,944],"a1-5.png":[1368,944],"a1-6.png":[1368,944],"a1-7.png":[1368,944],"a1-8.png":[1368,944],"a1-9.png":[1368,944],"a1-10.png":[1368,944],"a1-11.png":[1368,944],"a1-12.png":[1368,944],"a1-13.png":[1368,944],"a1-14.png":[1368,944],"a1-15.png":[1368,944],"a1-16.png":[1368,944],"a1-17.png":[1368,944],"a2-0.png":[1368,944],"a2-1.png":[1368,944],"a2-2.png":[1368,944],"a2-3.png":[1368,944],"a2-4.png":[1368,944],"a2-5.png":[1368,944],"a2-6.png":[1368,944],"a2-7.png":[1368,944],"a2-8.png":[1368,944],"a2-9.png":[1368,944],"a2-10.png":[1368,944],"a2-11.png":[1368,944],"a2-12.png":[1368,944],"a2-13.png":[1368,944],"a2-14.png":[1368,944],"a2-15.png":[1368,944],"a2-16.png":[1368,944],"a2-17.png":[1368,944],"eve-0.png":[1368,480],"eve-1.png":[1368,480],"eve-2.png":[1368,480],"night-0.png":[1368,944],"night-1.png":[1368,944],"night-2.png":[1368,944],"night-3.png":[1368,944],"night-4.png":[1368,944],"night-5.png":[1368,944],"v0.png":[390,722],"v1.png":[390,722],"v2.png":[390,722],"v3.png":[390,722],"v4.png":[390,722],"event0.gif":[684,472],"event1.gif":[684,472],"event2.gif":[684,472],"event3.gif":[684,472],"event4.gif":[684,472],"play-book.png":[390,722],"play-moon.png":[390,722],"play-ghost.png":[390,722],"shop-book.png":[390,722],"shop-moon.png":[390,722],"shop-ghost.png":[390,722],"spring-overview.png":[1200,1230],"autumn-overview.png":[1200,1230]};
+const spring=['元宵节','赖床节','春分','写信日','彩票日'],fall=['中秋节','读书日','怪兽夜'];
+const green=['小溪边','油菜田','郁金香田','农舍','菜地','果园','牧场','牧场入口'];
+const brown=['山顶风铃架','山顶小摊','山顶拱门','林荫路游艺摊','林荫路小摊','纸飞机场','机场拱门','航站楼小摊','机场游艺摊','街口游艺摊','街口拱门','公园手影戏','公园小摊','公园游艺摊','路口小摊','路口游艺摊','栗子试吃摊','栗子摊旁的小摊','街边小摊','商街游艺摊','过街拱门','码头小摊','码头拱门','码头游艺摊','码头纸船铺'];
+const scene=[0,1,0,2,2,3,4,5,6,7,7,8,9,9,10,10,11,11,12,13,14,15,16,16,17],stop=[0,5,11,16,24],day=[[2,4,7,11,13],[7,3,10]],act=['树叶漂流赛','跟着小蜜蜂','谁把花环拆了？','蒙眼猜厨房','果园捉迷藏'];
+const roles=['wind','flight','shadow','nuts','boat'],keys=['moon','book','ghost'];
+let season=0,fest=[2,0],spot=[1,11];
+const stage=document.querySelector('#stage'),rest=document.querySelector('#rest'),light=document.querySelector('#light');
+function zoom(e,link){
+ if (!light.showModal || e.button>0 || e.metaKey || e.altKey || e.ctrlKey || e.shiftKey) return;
+ e.preventDefault();
+ const el=link.querySelector('img'),im=light.querySelector('img');
+ im.alt=el.alt;im.src=el.src;
+ light.querySelector('#caption').textContent=el.alt;
+ light.querySelector('a').href=el.src;
+ light.showModal();
+}
+light.addEventListener('click',e=>{if(e.target===light)light.close()});
+function pic(id,l,hero=false){
+ const url=img[id],[w,h]=sizes[url];
+ return '<a class="picture" href="'+url+'" aria-label="放大'+l+'" onclick="zoom(event,this)"><img width="'+w+'" height="'+h+'" '+(hero?'fetchpriority="high"':'loading="lazy"')+' decoding="async" alt="'+l+'" src="'+url+'"></a>';
+}
+function chip(label,action,selected){return '<button class="chip" aria-pressed="'+selected+'" onclick="'+action+'">'+label+'</button>'}
+function grid(head,note,list,n=3,cls=''){return '<section><h2>'+head+'</h2><p>'+note+'</p><div style="--n:'+n+'" class="sheet '+cls+'">'+list.map(([id,l])=>'<figure>'+pic(id,l)+'<figcaption>'+l+'</figcaption></figure>').join('')+'</div></section>'}
+function choose(s){
+ const target=s?'#autumn':'#spring';
+ if(location.hash!==target && (s||location.hash)) history.replaceState(null,'',target);
+ season=s;document.body.classList.toggle('fall',s===1);document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i===s));show();more()}
+function show(){
+ const s=season,i=spot[s],f=fest[s],list=s?fall:spring;
+ const name=(s?brown:green)[i],file=(s?'a'+f+'-'+scene[i]:'s'+f+'-'+i);
+ const nav=(s?[1,0,2]:[0,1,2,3,4]).map(j=>chip(list[j],'fest[season]='+j+';show()',f===j)).join('');
+ const locs=(s?stop:green.map((x,j)=>j)).map(j=>chip((s?brown:green)[j],'spot[season]='+j+';show()',i===j)).join('');
+ let map='',jump='';
+ const opened=stage.querySelector('.mapPane')?.open??(innerWidth>850);
+ if(s){
+ jump='<div class="select-site"><label for="jump">全部地点</label><select id="jump" onchange="locate(+this.value)">'+brown.map((n,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+n+'</option>').join('')+'</select></div>';
+ map='<details class="mapPane" '+(opened?'open':'')+'><summary>栗尾市地图　25 个地点</summary><div class="chart"><img loading="lazy" src="'+img.map+'" alt="栗尾市全图">'+sites.map(([role,x,y],j)=>'<button title="'+brown[j]+'" aria-label="'+brown[j]+'" aria-pressed="'+(i===j)+'" class="pin '+(stop.includes(j)?'stamp':role)+'" style="left:'+x/9.94+'%;top:'+y/21.76+'%" onclick="locate('+j+')">'+(stop.includes(j)?stop.indexOf(j)+1:'')+'</button>').join('')+'</div><div class="legend"><span><b class="stamp"></b>集章</span><span><b class="shop"></b>商摊</span><span><b class="play"></b>游艺</span><span><b class="gate"></b>拱门</span></div></details>';
+ }
+ stage.innerHTML='<div class="controls">'+nav+'</div><div class="'+(s?'city':'')+'"><div id="mainview">'+pic(file,list[f]+'　'+name,true)+'<div class="info"><strong>'+name+'　'+list[f]+'</strong><small>'+(s?'秋':'春')+'季第 '+day[s][f]+' 天　轻点放大，长按保存</small></div><div class="pick">'+locs+'</div>'+jump+'</div>'+map+'</div>';
+}
+function locate(j){spot[1]=j;show();if(innerWidth<=850)stage.scrollIntoView({block:'start'})}
+function more(){
+rest.innerHTML=season?
+grid('从山顶到码头','点开地图上的 25 个位置可以切换取景。下面五段动图记录了在每个集章点做出选择后的动作',stop.map((j,t)=>['event'+t,(t+1)+'　'+brown[j]]),3,'scene')+
+grid('五枚纪念章','中秋节的手机画面。风铃朝哪边、纸飞机怎么折、手影要变成谁，都由你选',roles.map((r,t)=>['c-'+r,brown[stop[t]]]).concat([['c-gate','五枚章盖满后回到拱门']]))+
+grid('节日小摊和游艺摊','三个节日，三组小游戏和限定商品',[[1,'接力赛'],[0,'翻翻乐'],[2,'找不同']].map(([t,l])=>['play-'+keys[t],fall[t]+'　'+l]).concat([1,0,2].map(t=>['shop-'+keys[t],fall[t]+'限定'])))+
+grid('中秋夜','同一天晚上八点，从山顶走到水边',[0,5,11,19,22,24].map((j,t)=>['night-'+t,brown[j]]),3,'scene')+
+grid('中秋节的山顶','同一位置、同一时间，看栗尾市修复前后的变化',[['before','修复前'],['after','修复后']],2,'pair'):
+grid('花印游园会','沿途有五站。集满三枚花印就能从草莓、桃子和苹果里选一个带回家。点击手机画面查看题目',act.map((a,i)=>['v'+i,(i+1)+'　'+green[[0,1,2,3,5][i]]+'　'+a]).concat([['v-fruit','三枚花印　挑一份水果']] ))+
+grid('春分的集市','逛完果园，可以继续逛限定摊，或玩一局找不同',[['v-end','集齐五枚花印'],['v-shop','春分限定'],['v-play','找不同']])+
+grid('元宵夜','晚上八点的溪边、油菜田和农舍',[0,1,3].map((j,t)=>['eve-'+t,green[j]]),1);
+rest.innerHTML+=grid('手机上的节日','竖屏下的春分和中秋节',[['spring-ui','茵菲谷　春分'],['autumn-ui','栗尾市　中秋节']],2);
+}
+function openSeason(){choose(location.hash==='#autumn'?1:0)}
+window.addEventListener('hashchange',openSeason);
+openSeason();
+</script></body></html>
