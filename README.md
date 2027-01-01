@@ -17,7 +17,7 @@
 
 旅行地点和委托随进度开放。栗尾市街坊支线要等当地主线完成。雪松镇有些人只在特定时段出现。
 
-[手机四季地图试玩](https://omen-2778.github.io/Desktop-Buddy-Releases/map-test/phone/) · [电脑四季地图试玩](https://omen-2778.github.io/Desktop-Buddy-Releases/map-test/) · [任务手册，含剧透](https://omen-2778.github.io/Desktop-Buddy-Releases/romance/atelier/quests.html?v=cc3b5a8)
+[电脑四季地图试玩](https://omen-2778.github.io/Desktop-Buddy-Releases/map-test/) · [任务手册，含剧透](https://omen-2778.github.io/Desktop-Buddy-Releases/romance/atelier/quests.html?v=cc3b5a8)
 
 Windows 版与网页试玩分别保存。自选目录使用 `save.pctest.json`。早期测试版的 `save.json` 可先在旧版导出再导入。
 
