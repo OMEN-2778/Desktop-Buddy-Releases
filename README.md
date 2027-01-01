@@ -6,6 +6,13 @@
 
 ## 这次可以试试
 
+- 电脑版默认开启毛玻璃，沿用已保存的选择。设置共用一层毛玻璃，弹窗外保持透明。25% 档的长列表在框内滚动。
+- 悬停情绪或日记，展开人脉、任务、音乐、隐藏和游戏信息。75% 和 100% 档上方界面与 50% 档等宽，靠右排列。
+- 商品详情点 × 或按 Esc 回到货架。从商品进入仓库也可逐层返回。机会卡结果收回小人，心情飞向情绪图标。
+- 初次启动背景音乐为 25%，音效为 50%。提高了 29 首配乐的码率。原有音量与静音设置保留。
+
+## 开局与收集
+
 - 第一次开局先选语言。教程后进入「建立你的人际关系」，先选造型，再填资料、挑性格。性别在五个表情下方。
 - 在「资料 → 住处」选择「一起住」，完成后直接加入家庭。空床不足会补床，必要时加一层。
 - 取消固定生日，下午 2 点至 5 点前在家吃零食可获得小蛋糕贴纸。收集过的贴纸保留。
@@ -37,5 +44,8 @@ Windows 版与网页试玩分别保存。自选目录使用 `save.pctest.json`�
 Choose a language on first launch. In the relationship editor, choose a look, then select Live together under Profile → Home. Extra beds or a new floor may be added when you confirm. Have a snack at home between 2 and 5 PM for the cake sticker.
 
 Long names scroll when needed. The mood badge stays visible during conversations. Select a gray sticker to see how to earn it, then decorate diary entries, photos and household profiles. The focus clock now plays a recording of rainfall.
+
+Frosted panels keep the surrounding desktop clear. The diary icon stays put when you hover. Hover over the mood face or diary to show five shortcuts. At 25%, scroll inside Settings or Collections. At 75% and 100%, the top controls stay the same width as at 50% and align to the right.
+Use × or Esc to return from item details to the shelf. Music and effects start at 25% and 50% on a new install. We upgraded the audio quality of 29 tracks. Your saved volume settings take priority.
 
 [Download for Windows 10 / 11 x64](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-quests/Desktop-Buddy-PC-Test-Win64.zip). Extract all files together. The unsigned build needs Microsoft Edge WebView2 Runtime and keeps its test saves separate from the retail game. Back up your progress before importing a save.
