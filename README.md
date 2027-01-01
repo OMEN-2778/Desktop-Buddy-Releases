@@ -1,28 +1,26 @@
-# Desktop Buddy · 一起住吧
+# 桌面小屋 · 四季故事试玩版
 
-**[下载 Windows 10 / 11 x64 免安装测试版](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-family/Desktop-Buddy-PC-Test-Win64.zip)**　·　[下载校验值](SHA256SUMS.txt)　·　[看实机总览](household.png)
+[下载 Windows 10 / 11 x64 免安装包](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-quests/Desktop-Buddy-PC-Test-Win64.zip) · [校验文件](SHA256SUMS.txt)
 
-完整解压到新文件夹，保留同目录的 `WebView2Loader.dll`，双击 `Desktop Buddy PC Test.exe`。这是未签名的单机测试包，需要 Microsoft Edge WebView2 运行时。
+完整解压到新文件夹，将 `WebView2Loader.dll` 留在同目录，双击 `Desktop Buddy PC Test.exe`。需要 Microsoft Edge WebView2 运行时。这是未签名的独立测试包，沿用此前 PC 测试版的默认存档，与正式版分开。建议升级前先在旧版导出备份。
 
-测试版沿用之前 PC 测试版的默认存档，和正式版分开。自选目录时，测试版使用 `save.pctest.json`。如果旧测试进度在自选目录的 `save.json`，可在旧测试版导出一份副本，再到本版导入。建议保留导入前的备份。
+## 四季里的 57 个故事
 
-## 在家做点什么
+从家门出发，到达当地后找街坊聊聊。小人的性格会影响回应，头像和在场人物也会随着对白换表情、做动作。不同选择可能影响结局和回访。
 
-点小人选「日常动作」，或右键点空地。点沙发坐下喝水，点窗户看风景，点盆栽浇水。没有安排时，家人也会自己找事做。
+| 地点 | 故事 |
+| --- | --- |
+| 茵菲谷 | 10 |
+| 草帽湾 | 10 |
+| 栗尾市 | 24 条街坊支线和 1 个维修摊任务 |
+| 雪松镇 | 12 |
 
-![六段实机动作，浇花、扫地、坐下喝水、看书、伸懒腰、看窗外](daily.gif)
+旅行地点和委托随进度开放。栗尾市街坊支线要等当地主线完成。雪松镇有些人只在特定时段出现。
 
-点空白处，小人会走向这一列能站的位置。跨层会走楼梯。人物、门和家具保留各自的互动。单独外出时点其他家人的小表情，会先转场回家，再交给新主控。通话、剧情、同行和飞行等需要先结束。
+[手机四季地图试玩](https://omen-2778.github.io/Desktop-Buddy-Releases/map-test/phone/) · [电脑四季地图试玩](https://omen-2778.github.io/Desktop-Buddy-Releases/map-test/) · [任务手册，含剧透](https://omen-2778.github.io/Desktop-Buddy-Releases/romance/atelier/quests.html?v=cc3b5a8)
 
-## 搬进来吧
+Windows 版与网页试玩分别保存。自选目录使用 `save.pctest.json`。早期测试版的 `save.json` 可先在旧版导出再导入。
 
-在自家点小人，打开「家庭」。从捏人或邀请熟人开始，选好关系和床位。最多 6 人和 4 只宠物。可以和恋人结婚，邀请对方搬进来，一起养育孩子。
+## Desktop Buddy · Four Seasons Playtest
 
-![小表情按加入顺序排列，悬停看头像和名字，点击切换主控](household.gif)
-
-- 悬停在表情上看姓名，点击小表情换人。倒三角跟着当前主控。之前的主控会接着做完正在做的事。
-- 全家共用房屋、任务、栗尾市剧情、仓库、丢丢平板、钱和宠物好感。每个人有自己的需求、心情和人脉。
-- 家人相处有 696 组日常对白、169 张选择卡和 529 组因果事件。中英文共用进度。回应会影响心情、关系和之后发生的事。想回看可以打开日记和家庭回忆。
-- 孩子加入后就可以自定义和操控。这版还没有孕期、自动长大和离婚。
-
-![家庭、居家动作、角色设置、日常选择和结婚的游戏截图](household.png)
+[Download for Windows 10 / 11 x64](https://github.com/OMEN-2778/Desktop-Buddy-Releases/raw/refs/heads/pc-test-quests/Desktop-Buddy-PC-Test-Win64.zip). Extract all files together. The unsigned build needs Microsoft Edge WebView2 Runtime and keeps its test saves separate from the retail game. Back up your progress before importing a save.
