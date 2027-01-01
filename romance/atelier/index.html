@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf4e9">
+<title>桌面小屋 · 试衣镜与四季任务手册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f2e7;color:#463950;font:16px/1.55 system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
+main{max-width:960px;padding:22px max(14px,env(safe-area-inset-left)) calc(30px + env(safe-area-inset-bottom));margin:auto}
+h1,h2,p,figure{margin:0}h1{font-weight:800;font-size:clamp(24px,5vw,33px);line-height:1.35;letter-spacing:.02em}
+header{display:flex;align-items:center;gap:13px;margin:0 4px 17px}header svg{width:54px;height:54px;flex:none}
+header p{font-size:14px;color:#745b65;font-weight:600;margin-top:2px}
+a{color:inherit;text-decoration:none;touch-action:manipulation}
+nav,.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+nav a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1px 6px;padding:13px 17px;border:2px solid #74a496;border-bottom-width:4px;background:#def1e5;border-radius:17px;color:#275e54}
+nav a:last-of-type{border-color:#b39db1;background:#efe6f0;color:#63486b}
+nav a::after{content:'›';grid-area:1 / 2 / 3 / 3;font-size:25px;line-height:1}
+nav strong{font-size:19px}nav span{font-size:14px}
+nav a:active{transform:translateY(2px)}a:focus-visible{outline:3px solid #337491;outline-offset:2px}
+.gallery{margin-top:18px;align-items:start;gap:20px}h2{font-size:18px;display:flex;align-items:center;gap:9px;margin:0 2px 10px}
+h2:before{content:'';width:8px;height:16px;background:#599380;border-radius:2px}h2 small{margin-left:auto;font-size:13px;font-weight:500;color:#745b65}
+video,img{display:block;width:100%;height:auto}video,figure{background:#fffaf1;border:2px solid #bbabb0;border-radius:17px;overflow:hidden}
+video{aspect-ratio:9/11}figure+figure{margin-top:15px}figcaption,.file{display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:650;gap:5px}
+figcaption{padding:9px 13px;border-top:1px solid #e7dbd4}figcaption span,.file a{font-size:14px;color:#2b6759}
+.file{gap:16px;justify-content:center}.file a{display:flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:680px){.gallery{display:block}nav{gap:9px}nav strong{font-size:clamp(15px,4.2vw,18px)}nav a{padding:11px 10px;gap:2px}nav span{font-size:12px}section+section{margin-top:12px}header{gap:11px}header p{font-size:13px}}
+@media(max-width:354px){nav a::after{display:none}nav a{grid-template-columns:1fr}header svg{width:43px;height:43px}}
+@media(prefers-reduced-motion:no-preference){nav a{transition:transform .12s ease-out}}
+</style>
+</head>
+<body><main>
+<header>
+<svg viewBox="0 0 26 26" aria-hidden="true" shape-rendering="crispEdges">
+<path fill="#52435d" d="M7 2h12v2h4v3h2v12h-2v3h-3v2H6v-2H3v-3H1V7h2V4h4z"/>
+<path fill="#99ceb7" d="M7 4h12v2h3v2h1v10h-2v2h-2v2H7v-2H5v-2H3V8h1V6h3z"/>
+<path fill="#fff6ce" d="M6 6h4v2h6V6h4v4h2v4h-4v6H8v-6H4v-4h2z"/>
+<path fill="#cb765f" d="M10 11h2v1h2v-1h2v3h-1v1h-1v1h-2v-1h-1v-1h-1z"/>
+</svg>
+<div><h1>桌面小屋</h1><p>小人表情、穿搭与四季故事</p></div>
+</header>
+<nav aria-label="互动与阅读">
+<a href="mirror.html"><strong>互动试衣镜</strong><span>25 种表情 · 5 套穿搭</span></a>
+<a href="quests.html"><strong>四季任务手册</strong><span>主线、支线与对白</span></a>
+</nav>
+<div class="gallery">
+<section>
+<h2>自绘服装动作<small>16 秒 · 无声</small></h2>
+<video controls playsinline preload="none" poster="poster.png" width="864" height="1056" src="outfits.mp4" aria-label="六种情绪下的自绘上衣、短袖、背心、条纹和童装动作演示"></video>
+<div class="file"><a href="outfits.mp4">单独播放</a><a href="outfits.mp4" download>下载视频</a></div>
+</section>
+<section>
+<h2>表情和动作图册<small>点图查看原图</small></h2>
+<figure><a href="faces-zh.png"><img width="1228" height="1064" src="faces-zh.png" alt="两个小人并排展示自然、害羞、憋笑等 25 种表情"><figcaption>小人的 25 种表情<span>查看原图 ›</span></figcaption></a></figure>
+<figure><a href="bg-preview-bilingual.png"><img width="1080" height="1458" src="bg-preview-bilingual.png" alt="自绘上衣的站立、伸手、挥手、坐下、害羞和蹲下动作"><figcaption>自绘上衣的 6 个动作<span>查看原图 ›</span></figcaption></a></figure>
+</section>
+</div>
+</main></body></html>
